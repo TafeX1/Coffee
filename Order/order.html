@@ -7,6 +7,9 @@
     <title>Order</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -28,7 +31,7 @@
         </div>
     </section>
     <!-- end welcome -->
-    <!-- first card -->
+    <!-- Macchiato card -->
     <div class="container coflist">
         <div class="row justify-content-center gap-2">
             <h5>Order your coffee </h5>
@@ -40,10 +43,11 @@
                         finish.
                         card's content.</p>
                     <p class="text-success fw-bold">5.65$</p>
-                    <a href="#" class="btn btn-warning w-75">Order</a>
+                    <a href="#" class="btn btn-warning w-75" data-bs-toggle="modal" data-bs-target="#Macchiato">More
+                        Details</a>
                 </div>
             </div>
-            <!-- second card -->
+            <!-- Black Coffee card -->
             <div class="card">
                 <img src="work-img/Black-Coffee.png" class="card-img-top pt-3" alt="img not found">
                 <div class="card-body">
@@ -52,10 +56,11 @@
                     <p class="card-text">A pure brew of ground coffee beans and hot water, served without milk or sugar.
                         card's content.</p>
                     <p class="text-success fw-bold"> 3.75$</p>
-                    <a href="#" class="btn btn-warning w-75">Order</a>
+                    <a href="#" class="btn btn-warning w-75" data-bs-toggle="modal" data-bs-target="#Black-Coffee">More
+                        Details</a>
                 </div>
             </div>
-            <!-- third card -->
+            <!-- Flat white card -->
             <div class="card">
                 <img src="work-img/Flat-White.png" class="card-img-top pt-3" alt="img not found">
                 <div class="card-body">
@@ -63,10 +68,11 @@
                     <p class="card-text">A concentrated espresso base blended with velvety microfoam milk for a smooth,
                         creamy, and robust finish.</p>
                     <p class="text-success fw-bold">4.45$</p>
-                    <a href="#" class="btn btn-warning w-75">Order</a>
+                    <a href="#" class="btn btn-warning w-75" data-bs-toggle="modal" data-bs-target="#Flat-white">More
+                        Details</a>
                 </div>
             </div>
-            <!-- fourth card -->
+            <!-- Cappuccino card -->
             <div class="card">
                 <img src="work-img/Cappuccino.png" class="card-img-top pt-3" alt="img not found">
                 <div class="card-body">
@@ -75,57 +81,62 @@
                         foam on top.
                         card's content.</p>
                     <p class="text-success fw-bold">6.25$</p>
-                    <a href="#" class="btn btn-warning w-75">Order</a>
+                    <a href="#" class="btn btn-warning w-75" data-bs-toggle="modal" data-bs-target="#Cappuccino">More
+                        Details</a>
                 </div>
             </div>
         </div>
     </div>
     <!-- end four cards -->
-    <!-- first card -->
+    <!-- Double leaf card -->
     <div class="container coflist">
         <div class="row justify-content-center gap-2">
             <h5>Special coffee </h5>
             <div class="card">
-                <img src="work-img/noidea1.png" class="card-img-top pt-3" alt="img not found">
+                <img src="work-img/Double-leaf.png" class="card-img-top pt-3" alt="img not found">
                 <div class="card-body">
                     <h5 class="card-title">Double leaf</h5>
                     <p class="card-text">A decadent fusion of rich espresso and chocolate, It is prepared by mixing a
                         shot of espresso.</p>
-                    <p class="text-success fw-bold">5.65$</p>
-                    <a href="#" class="btn btn-warning w-75">Order</a>
+                    <p class="text-success fw-bold">7.45$</p>
+                    <a href="#" class="btn btn-warning w-75" data-bs-toggle="modal" data-bs-target="#Double-leaf">More
+                        Details</a>
                 </div>
             </div>
-            <!-- second card -->
+            <!-- Single leaf card -->
             <div class="card">
-                <img src="work-img/noidea2.png" class="card-img-top pt-3" alt="img not found">
+                <img src="work-img/Single-leaf.png" class="card-img-top pt-3" alt="img not found">
                 <div class="card-body">
                     <h5 class="card-title"> Single leaf
                     </h5>
                     <p class="card-text">A classic consisting of equal parts espresso and warm, silky steamed milk,
                         perfect balance.</p>
-                    <p class="text-success fw-bold"> 3.75$</p>
-                    <a href="#" class="btn btn-warning w-75">Order</a>
+                    <p class="text-success fw-bold"> 4.65$</p>
+                    <a href="#" class="btn btn-warning w-75" data-bs-toggle="modal" data-bs-target="#Single-leaf">More
+                        Details</a>
                 </div>
             </div>
-            <!-- third card -->
+            <!-- Galaxy coffee card -->
             <div class="card">
-                <img src="work-img/noidea3.png" class="card-img-top pt-3" alt="img not found">
+                <img src="work-img/Galaxy-coffee.png" class="card-img-top pt-3" alt="img not found">
                 <div class="card-body">
                     <h5 class="card-title">Galaxy coffee</h5>
                     <p class="card-text">The Caramel Macchiato is prepared by combining steamed milk and
                         vanilla-flavored syrup.</p>
-                    <p class="text-success fw-bold">4.45$</p>
-                    <a href="#" class="btn btn-warning w-75">Order</a>
+                    <p class="text-success fw-bold">9.99$</p>
+                    <a href="#" class="btn btn-warning w-75" data-bs-toggle="modal" data-bs-target="#Galaxy-coffee">More
+                        Details</a>
                 </div>
             </div>
-            <!-- fourth card -->
+            <!-- Ros-cappuccino card -->
             <div class="card">
-                <img src="work-img/noidea4.png" class="card-img-top pt-3" alt="img not found">
+                <img src="work-img/ros-cappuccino.png" class="card-img-top pt-3" alt="img not found">
                 <div class="card-body">
-                    <h5 class="card-title">Cappuccino</h5>
+                    <h5 class="card-title">ros cappuccino</h5>
                     <p class="card-text">A seasonal coffee beverage that has become a cultural phenomenon.</p>
-                    <p class="text-success fw-bold">6.25$</p>
-                    <a href="#" class="btn btn-warning w-75">Order</a>
+                    <p class="text-success fw-bold">8.45$</p>
+                    <a href="#" class="btn btn-warning w-75" data-bs-toggle="modal"
+                        data-bs-target="#ros-cappuccino">More Details</a>
                 </div>
             </div>
         </div>
@@ -137,45 +148,49 @@
     <div class="container coflist">
         <div class="row justify-content-center gap-2">
             <h5>Order your dessert </h5>
-            <!-- first card -->
+            <!-- Mocha Cheesecake card -->
             <div class="card">
-                <img src="work-img/caramel-ice-cream-dessert0.jpg" class="card-img-top pt-3" alt="img not found">
+                <img src="work-img/Mocha-Cheesecake.jpg" class="card-img-top pt-3" alt="img not found">
                 <div class="card-body">
                     <h5 class="card-title">Mocha Cheesecake</h5>
                     <p class="card-text">A decadent fusion of rich espresso and chocolate.</p>
-                    <p class="text-success fw-bold">5.65$</p>
-                    <a href="#" class="btn btn-warning w-75">Order</a>
+                    <p class="text-success fw-bold">3.25$</p>
+                    <a href="#" class="btn btn-warning w-75" data-bs-toggle="modal"
+                        data-bs-target="#Mocha-Cheesecake">More Details</a>
                 </div>
             </div>
-            <!-- second card -->
+            <!-- Panna Cotta card -->
             <div class="card">
-                <img src="work-img/test1.webp" class="card-img-top pt-3" alt="img not found">
+                <img src="work-img/Panna-Cotta.webp" class="card-img-top pt-3" alt="img not found">
                 <div class="card-body">
                     <h5 class="card-title"> Panna Cotta
                     </h5>
                     <p class="card-text">A classic consisting of equal parts espresso and warm, silky steamed milk.</p>
-                    <p class="text-success fw-bold"> 3.75$</p>
-                    <a href="#" class="btn btn-warning w-75">Order</a>
+                    <p class="text-success fw-bold"> 2.65$</p>
+                    <a href="#" class="btn btn-warning w-75" data-bs-toggle="modal" data-bs-target="#Panna-Cotta">More
+                        Details</a>
                 </div>
             </div>
-            <!-- third card -->
+            <!-- Mont Blanc card -->
             <div class="card">
-                <img src="work-img/test2.jpg" class="card-img-top pt-3" alt="img not found">
+                <img src="work-img/Mont-Blanc.jpg" class="card-img-top pt-3" alt="img not found">
                 <div class="card-body">
-                    <h5 class="card-title">macchiato</h5>
-                    <p class="card-text">A caramel Macchiato prepared by combining steamed milk .</p>
-                    <p class="text-success fw-bold">4.45$</p>
-                    <a href="#" class="btn btn-warning w-75">Order</a>
+                    <h5 class="card-title">Mont Blanc</h5>
+                    <p class="card-text">A classic dessert known for its distinctive mountain-like shape.</p>
+                    <p class="text-success fw-bold">3.15$</p>
+                    <a href="#" class="btn btn-warning w-75" data-bs-toggle="modal" data-bs-target="#Mont-Blanc">More
+                        Details</a>
                 </div>
             </div>
-            <!-- fourth card -->
+            <!-- cho donuts card -->
             <div class="card">
-                <img src="work-img/test3jfif.jfif" class="card-img-top pt-3" alt="img not found">
+                <img src="work-img/cho-donuts.jfif" class="card-img-top pt-3" alt="img not found">
                 <div class="card-body">
                     <h5 class="card-title"> cho donuts</h5>
                     <p class="card-text">A seasonal coffee beverage that a cultural phenomenon.</p>
-                    <p class="text-success fw-bold">6.25$</p>
-                    <a href="#" class="btn btn-warning w-75">Order</a>
+                    <p class="text-success fw-bold">2.25$</p>
+                    <a href="#" class="btn btn-warning w-75" data-bs-toggle="modal" data-bs-target="#cho-donuts">More
+                        Details</a>
                 </div>
             </div>
         </div>
@@ -184,66 +199,669 @@
     <div class="container coflist">
         <div class="row justify-content-center gap-2">
             <h5>Special dessert </h5>
-            <!-- first card -->
+            <!-- Caramel Pie card -->
             <div class="card">
-                <img src="work-img/test4.jpg" class="card-img-top pt-3" alt="img not found">
+                <img src="work-img/Caramel-Pie.jpg" class="card-img-top pt-3" alt="img not found">
                 <div class="card-body">
                     <h5 class="card-title">Caramel Pie</h5>
-                    <p class="card-text">a rich, Southern-style dessert characterized by a deep caramelized sugar flavor, often featuring a custard-like.</p>
-                    <p class="text-success fw-bold">5.65$</p>
-                    <a href="#" class="btn btn-warning w-75">Order</a>
+                    <p class="card-text">a rich, Southern-style dessert characterized by a deep caramelized sugar
+                        flavor, often featuring a custard-like.</p>
+                    <p class="text-success fw-bold">3.25$</p>
+                    <a href="#" class="btn btn-warning w-75" data-bs-toggle="modal" data-bs-target="#Caramel-Pie">More
+                        Details</a>
                 </div>
             </div>
-            <!-- second card -->
+            <!-- Tiramisu card -->
             <div class="card">
-                <img src="work-img/test5.jfif" class="card-img-top pt-3" alt="img not found">
+                <img src="work-img/Tiramisu.jfif" class="card-img-top pt-3" alt="img not found">
                 <div class="card-body">
                     <h5 class="card-title"> Tiramisu
                     </h5>
-                    <p class="card-text">a popular Italian dessert known for its coffee-soaked ladyfingers and creamy mascarpone filling.</p>
-                    <p class="text-success fw-bold"> 3.75$</p>
-                    <a href="#" class="btn btn-warning w-75">Order</a>
+                    <p class="card-text">a popular Italian dessert known for its coffee-soaked ladyfingers and creamy
+                        mascarpone filling.</p>
+                    <p class="text-success fw-bold"> 2.25$</p>
+                    <a href="#" class="btn btn-warning w-75" data-bs-toggle="modal" data-bs-target="#Tiramisu">More
+                        Details</a>
                 </div>
             </div>
-            <!-- third card -->
+            <!-- Pastries card -->
             <div class="card">
-                <img src="work-img/test7.avif" class="card-img-top pt-3" alt="img not found">
+                <img src="work-img/Pastries.avif" class="card-img-top pt-3" alt="img not found">
                 <div class="card-body">
                     <h5 class="card-title">Pastries</h5>
                     <p class="card-text">A Caramel Macchiato prepared by combining steamed milk and vanilla-flavored
                         syrup, taste good</p>
-                    <p class="text-success fw-bold">4.45$</p>
-                    <a href="#" class="btn btn-warning w-75">Order</a>
+                    <p class="text-success fw-bold">5.25$</p>
+                    <a href="#" class="btn btn-warning w-75" data-bs-toggle="modal" data-bs-target="#Pastries">More
+                        Details</a>
                 </div>
             </div>
-            <!-- fourth card -->
+            <!-- Berry Pavlova card -->
             <div class="card">
-                <img src="work-img/test8.jpg" class="card-img-top pt-3" alt="img not found">
+                <img src="work-img/Berry-Pavlova.jpg" class="card-img-top pt-3" alt="img not found">
                 <div class="card-body">
                     <h5 class="card-title">Berry Pavlova</h5>
-                    <p class="card-text">a classic dessert featuring a crisp meringue shell with a soft, marshmallow-like interior, topped with whipped cream and fresh berries</p>
-                    <p class="text-success fw-bold">6.25$</p>
-                    <a href="#" class="btn btn-warning w-75">Order</a>
+                    <p class="card-text">a classic dessert featuring a crisp meringue shell with a soft,
+                        marshmallow-like interior, topped with whipped cream and fresh</p>
+                    <p class="text-success fw-bold">6.15$</p>
+                    <a href="#" class="btn btn-warning w-75" data-bs-toggle="modal" data-bs-target="#Berry-Pavlova">More
+                        Details</a>
                 </div>
             </div>
         </div>
     </div>
     <!-- end four cards -->
-     <!-- Start discount -->
+    <!-- Start discount -->
     <section class="discount mt-3">
         <p class="off" style="color: rgb(146, 142, 142);">Join in and get 15% off!</p>
         <br>
-        <p class="subscribe" style=" color: rgb(255, 255, 255);">Subscribe to our newsletter in get 15% off discount code.
+        <p class="subscribe" style=" color: rgb(255, 255, 255);">Subscribe to our newsletter in get 15% off discount
+            code.
         </p>
         <div class=" mb-3 mt-3 text-center">
             <div class="d-flex">
                 <input type="Email" class="form-control mx-auto w-auto" id="Name" placeholder="Email">
-                <button type="button" class="btn ms-3" style="background-color: rgb(100, 52, 24); color: white;"> Submit </button>
+                <button type="button" class="btn ms-3" style="background-color: rgb(100, 52, 24); color: white;"> Submit
+                </button>
             </div>
         </div>
     </section>
     <!-- End discount -->
-
+    <!-- Macchiato -->
+    <div class="modal fade" id="Macchiato" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="exampleModalLabel">Macchiato</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="work-img/Macchiato.png" class="w-100 mb-2" style=" height: 250px; object-fit: cover;"
+                        alt="img not found">
+                    <h3 style="margin-bottom: 0px; padding-right:15px;">Macchiato latte <i class="fa-solid fa-star"></i>
+                    </h3>
+                    <p style="float: right; color: rgb(121, 112, 112); ">4.5 (2,330)</p>
+                    <p style="padding-top: 10px;">A small, strong Italian coffee drink consisting of a single or double
+                        shot of espresso "stained" or "marked" with a tiny amount of steamed milk and foam.</p>
+                    <div class="d-flex justify-content-between ">
+                        <p>Large</p>
+                        <p>6.50$</p>
+                    </div>
+                    <div class="d-flex justify-content-between ">
+                        <p>Medium</p>
+                        <p>5.65$</p>
+                    </div>
+                    <div class="d-flex justify-content-between ">
+                        <p>Small</p>
+                        <p>4.99$</p>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-success">Order</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Black-Coffee -->
+    <div class="modal fade" id="Black-Coffee" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="exampleModalLabel"> Black Coffee</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="work-img/Black-Coffee.png" class="w-100 mb-2" style=" height: 250px; object-fit: cover;"
+                        alt="img not found">
+                    <h3 style="margin-bottom: 0px; padding-right:15px;">Black Coffee
+                        <i class="fa-solid fa-star"></i>
+                    </h3>
+                    <p style="float: right; color: rgb(121, 112, 112); ">4.2 (1,970)</p>
+                    <p style="padding-top: 10px;">A simple, calorie-free beverage made by brewing ground coffee beans in
+                        hot water without any added milk, cream, or sugar.</p>
+                    <div class="d-flex justify-content-between ">
+                        <p>Large</p>
+                        <p>4.45$</p>
+                    </div>
+                    <div class="d-flex justify-content-between ">
+                        <p>Medium</p>
+                        <p>3.75$</p>
+                    </div>
+                    <div class="d-flex justify-content-between ">
+                        <p>Small</p>
+                        <p>3.15$</p>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-success">Order</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Flat-white -->
+    <div class="modal fade" id="Flat-white" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="Flat white"> Flat white</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="work-img/Flat-White.png" class="w-100 mb-2" style=" height: 250px; object-fit: cover;"
+                        alt="img not found">
+                    <h3 style="margin-bottom: 0px; padding-right:15px;">Flat white
+                        <i class="fa-solid fa-star"></i>
+                    </h3>
+                    <p style="float: right; color: rgb(121, 112, 112); ">4.4 (1,970)</p>
+                    <p style="padding-top: 10px;">A popular espresso-based coffee drink consisting of a double shot of
+                        espresso combined with a thin layer of velvety microfoam milk</p>
+                    <div class="d-flex justify-content-between ">
+                        <p>Large</p>
+                        <p>5.20$</p>
+                    </div>
+                    <div class="d-flex justify-content-between ">
+                        <p>Medium</p>
+                        <p>4.45$</p>
+                    </div>
+                    <div class="d-flex justify-content-between ">
+                        <p>Small</p>
+                        <p>4.00$</p>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-success">Order</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Cappuccino -->
+    <div class="modal fade" id="Cappuccino" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="exampleModalLabel"> Cappuccino</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="work-img/Cappuccino.png" class="w-100 mb-2" style=" height: 250px; object-fit: cover;"
+                        alt="img not found">
+                    <h3 style="margin-bottom: 0px; padding-right:15px;">Cappuccino
+                        <i class="fa-solid fa-star"></i>
+                    </h3>
+                    <p style="float: right; color: rgb(121, 112, 112); ">4.7 (3,200)</p>
+                    <p style="padding-top: 10px;">A popular espresso-based Italian coffee drink traditionally composed
+                        of equal parts espresso, steamed milk, and milk foam</p>
+                    <div class="d-flex justify-content-between ">
+                        <p>Large</p>
+                        <p>7.25$</p>
+                    </div>
+                    <div class="d-flex justify-content-between ">
+                        <p>Medium</p>
+                        <p>6.25$</p>
+                    </div>
+                    <div class="d-flex justify-content-between ">
+                        <p>Small</p>
+                        <p>5.75$</p>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-success">Order</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Double leaf -->
+    <div class="modal fade" id="Double-leaf" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="exampleModalLabel"> Double leaf</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="work-img/Double-leaf.png" class="w-100 mb-2" style=" height: 250px; object-fit: cover;"
+                        alt="img not found">
+                    <h3 style="margin-bottom: 0px; padding-right:15px;">Double leaf
+                        <i class="fa-solid fa-star"></i>
+                    </h3>
+                    <p style="float: right; color: rgb(121, 112, 112); ">4.7 (3,320)</p>
+                    <p style="padding-top: 10px;">A specific, continuous pouring technique in latte art, often called a
+                        Rosetta or fern pattern with two main leafy structures, crafted by skilled baristas to enhance
+                        the visual appeal of a latte.</p>
+                    <div class="d-flex justify-content-between ">
+                        <p>Large</p>
+                        <p>8.25$</p>
+                    </div>
+                    <div class="d-flex justify-content-between ">
+                        <p>Medium</p>
+                        <p>7.45$</p>
+                    </div>
+                    <div class="d-flex justify-content-between ">
+                        <p>Small</p>
+                        <p>6.85$</p>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-success">Order</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Single leaf -->
+    <div class="modal fade" id="Single-leaf" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="exampleModalLabel"> Single leaf</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="work-img/Single-leaf.png" class="w-100 mb-2" style=" height: 250px; object-fit: cover;"
+                        alt="img not found">
+                    <h3 style="margin-bottom: 0px; padding-right:15px;">Single leaf
+                        <i class="fa-solid fa-star"></i>
+                    </h3>
+                    <p style="float: right; color: rgb(121, 112, 112); ">4.7 (3,470)</p>
+                    <p style="padding-top: 10px;">A specific, continuous pouring technique in latte art, crafted by
+                        skilled baristas to enhance
+                        the visual appeal of a latte.</p>
+                    <div class="d-flex justify-content-between ">
+                        <p>Large</p>
+                        <p>6.25$</p>
+                    </div>
+                    <div class="d-flex justify-content-between ">
+                        <p>Medium</p>
+                        <p>4.65$</p>
+                    </div>
+                    <div class="d-flex justify-content-between ">
+                        <p>Small</p>
+                        <p>3.85$</p>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-success">Order</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Galaxy coffee -->
+    <div class="modal fade" id="Galaxy-coffee" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="exampleModalLabel"> Galaxy coffee</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="work-img/Galaxy-coffee.png" class="w-100 mb-2" style=" height: 250px; object-fit: cover;"
+                        alt="img not found">
+                    <h3 style="margin-bottom: 0px; padding-right:15px;">Galaxy coffee
+                        <i class="fa-solid fa-star"></i>
+                    </h3>
+                    <p style="float: right; color: rgb(121, 112, 112); ">4.9 (5.400)</p>
+                    <p style="padding-top: 10px;">A visually stunning, Instagram-worthy beverage featuring cosmic,
+                        deep-blue, or purple hues, often crafted using edible glitter, spirulina, or purple syrup</p>
+                    <div class="d-flex justify-content-between ">
+                        <p>Large</p>
+                        <p>12.45$</p>
+                    </div>
+                    <div class="d-flex justify-content-between ">
+                        <p>Medium</p>
+                        <p>9.99$</p>
+                    </div>
+                    <div class="d-flex justify-content-between ">
+                        <p>Small</p>
+                        <p>8.85$</p>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-success">Order</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- ros cappuccino -->
+    <div class="modal fade" id="ros-cappuccino" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="exampleModalLabel"> ros cappuccino</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="work-img/ros-cappuccino.png   " class="w-100 mb-2"
+                        style=" height: 250px; object-fit: cover;" alt="img not found">
+                    <h3 style="margin-bottom: 0px; padding-right:15px;">ros cappuccino
+                        <i class="fa-solid fa-star"></i>
+                    </h3>
+                    <p style="float: right; color: rgb(121, 112, 112); ">4.95 (5,910)</p>
+                    <p style="padding-top: 10px;">A popular espresso-based Italian coffee drink traditionally composed
+                        of equal parts espresso, steamed milk, and milk foam</p>
+                    <div class="d-flex justify-content-between ">
+                        <p>Large</p>
+                        <p>10.45$</p>
+                    </div>
+                    <div class="d-flex justify-content-between ">
+                        <p>Medium</p>
+                        <p>8.45$</p>
+                    </div>
+                    <div class="d-flex justify-content-between ">
+                        <p>Small</p>
+                        <p>7.75$</p>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-success">Order</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Mocha Cheesecake -->
+    <div class="modal fade" id="Mocha-Cheesecake" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="exampleModalLabel"> Mocha Cheesecake</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="work-img/Mocha-Cheesecake.jpg" class="w-100 mb-2"
+                        style=" height: 250px; object-fit: cover;" alt="img not found">
+                    <h3 style="margin-bottom: 0px; padding-right:15px;">Mocha Cheesecake
+                        <i class="fa-solid fa-star"></i>
+                    </h3>
+                    <p style="float: right; color: rgb(121, 112, 112); ">4.15 (1,210)</p>
+                    <p style="padding-top: 10px;">A rich, indulgent dessert that perfectly balances the flavors of
+                        coffee and chocolate, typically featuring a chocolate cookie crust, a creamy mocha-infused cream
+                        cheese filling, and a chocolate ganache topping.</p>
+                    <div class="d-flex justify-content-between ">
+                        <p>Large</p>
+                        <p>4.15$</p>
+                    </div>
+                    <div class="d-flex justify-content-between ">
+                        <p>Medium</p>
+                        <p>3.25$</p>
+                    </div>
+                    <div class="d-flex justify-content-between ">
+                        <p>Small</p>
+                        <p>2.75$</p>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-success">Order</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Panna Cotta -->
+    <div class="modal fade" id="Panna-Cotta" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="exampleModalLabel"> Panna Cotta</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="work-img/Panna-Cotta.webp " class="w-100 mb-2" style=" height: 250px; object-fit: cover;"
+                        alt="img not found">
+                    <h3 style="margin-bottom: 0px; padding-right:15px;">Panna Cotta
+                        <i class="fa-solid fa-star"></i>
+                    </h3>
+                    <p style="float: right; color: rgb(121, 112, 112); ">3.75 (970)</p>
+                    <p style="padding-top: 10px;"> A classic Italian dessert that translates to "cooked cream". It is a
+                        silky-smooth, chilled custard-like dessert, typically made by simmering cream, milk, sugar, and
+                        vanilla together and thickening it with gelatin. </p>
+                    <div class="d-flex justify-content-between ">
+                        <p>Large</p>
+                        <p>3.45$</p>
+                    </div>
+                    <div class="d-flex justify-content-between ">
+                        <p>Medium</p>
+                        <p>2.65$</p>
+                    </div>
+                    <div class="d-flex justify-content-between ">
+                        <p>Small</p>
+                        <p>1.95$</p>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-success">Order</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Mont Blanc -->
+    <div class="modal fade" id="Mont-Blanc" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="exampleModalLabel"> Mont Blanc</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="work-img/Mont-Blanc.jpg" class="w-100 mb-2" style=" height: 250px; object-fit: cover;"
+                        alt="img not found">
+                    <h3 style="margin-bottom: 0px; padding-right:15px;">Mont Blanc
+                        <i class="fa-solid fa-star"></i>
+                    </h3>
+                    <p style="float: right; color: rgb(121, 112, 112); ">3.65 (610)</p>
+                    <p style="padding-top: 10px;">A classic dessert known for its distinctive mountain-like shape, which
+                        is meant to resemble the snow-capped Mont Blanc in the Alps.</p>
+                    <div class="d-flex justify-content-between ">
+                        <p>Large</p>
+                        <p>3.85$</p>
+                    </div>
+                    <div class="d-flex justify-content-between ">
+                        <p>Medium</p>
+                        <p>3.15$</p>
+                    </div>
+                    <div class="d-flex justify-content-between ">
+                        <p>Small</p>
+                        <p>2.75$</p>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-success">Order</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- cho donuts -->
+    <div class="modal fade" id="cho-donuts" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="exampleModalLabel"> cho donuts</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="work-img/cho-donuts.jfif " class="w-100 mb-2" style=" height: 250px; object-fit: cover;"
+                        alt="img not found">
+                    <h3 style="margin-bottom: 0px; padding-right:15px;">cho donuts
+                        <i class="fa-solid fa-star"></i>
+                    </h3>
+                    <p style="float: right; color: rgb(121, 112, 112); ">4.45 (2,150)</p>
+                    <p style="padding-top: 10px;">A Chocolate Donut is a ring-shaped fried (or sometimes baked) dough
+                        confection that is coated in a chocolate glaze or ganache.</p>
+                    <div class="d-flex justify-content-between ">
+                        <p>Large</p>
+                        <p>2.85$</p>
+                    </div>
+                    <div class="d-flex justify-content-between ">
+                        <p>Medium</p>
+                        <p>2.25$</p>
+                    </div>
+                    <div class="d-flex justify-content-between ">
+                        <p>Small</p>
+                        <p>1.75$</p>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-success">Order</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Caramel Pie -->
+    <div class="modal fade" id="Caramel-Pie" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="exampleModalLabel"> Caramel-Pie</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="work-img/Caramel-Pie.jpg" class="w-100 mb-2" style=" height: 250px; object-fit: cover;"
+                        alt="img not found">
+                    <h3 style="margin-bottom: 0px; padding-right:15px;">Caramel-Pie
+                        <i class="fa-solid fa-star"></i>
+                    </h3>
+                    <p style="float: right; color: rgb(121, 112, 112); ">4.35 (940)</p>
+                    <p style="padding-top: 10px;">A Caramel Pie is a rich, sweet dessert typically featuring a smooth
+                        caramel filling set within a pastry or cookie crust.</p>
+                    <div class="d-flex justify-content-between ">
+                        <p>Large</p>
+                        <p>3.85$</p>
+                    </div>
+                    <div class="d-flex justify-content-between ">
+                        <p>Medium</p>
+                        <p>3.25$</p>
+                    </div>
+                    <div class="d-flex justify-content-between ">
+                        <p>Small</p>
+                        <p>2.85$</p>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-success">Order</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Tiramisu -->
+    <div class="modal fade" id="Tiramisu" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="exampleModalLabel"> Tiramisu</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="work-img/Tiramisu.jfif " class="w-100 mb-2" style=" height: 250px; object-fit: cover;"
+                        alt="img not found">
+                    <h3 style="margin-bottom: 0px; padding-right:15px;">Tiramisu
+                        <i class="fa-solid fa-star"></i>
+                    </h3>
+                    <p style="float: right; color: rgb(121, 112, 112); ">3.45 (810)</p>
+                    <p style="padding-top: 10px;">A famous, no-bake Italian dessert known for its coffee-soaked
+                        ladyfingers and rich mascarpone cream.</p>
+                    <div class="d-flex justify-content-between ">
+                        <p>Large</p>
+                        <p>2.65$</p>
+                    </div>
+                    <div class="d-flex justify-content-between ">
+                        <p>Medium</p>
+                        <p>2.25$</p>
+                    </div>
+                    <div class="d-flex justify-content-between ">
+                        <p>Small</p>
+                        <p>1.85$</p>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-success">Order</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Pastries -->
+    <div class="modal fade" id="Pastries" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="exampleModalLabel">Pastries</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="work-img/Pastries.avif " class="w-100 mb-2" style=" height: 250px; object-fit: cover;"
+                        alt="img not found">
+                    <h3 style="margin-bottom: 0px; padding-right:15px;">Pastries
+                        <i class="fa-solid fa-star"></i>
+                    </h3>
+                    <p style="float: right; color: rgb(121, 112, 112); ">4.65 (2,110)</p>
+                    <p style="padding-top: 10px;">A Parisian concept where a variety of bite-sized desserts are served
+                        together.</p>
+                    <div class="d-flex justify-content-between ">
+                        <p>Large</p>
+                        <p>6.15$</p>
+                    </div>
+                    <div class="d-flex justify-content-between ">
+                        <p>Medium</p>
+                        <p>5.25$</p>
+                    </div>
+                    <div class="d-flex justify-content-between ">
+                        <p>Small</p>
+                        <p>4.65$</p>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-success">Order</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Berry Pavlova -->
+    <div class="modal fade" id="Berry-Pavlova" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="exampleModalLabel"> Berry Pavlova</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="work-img/Berry-Pavlova.jpg" class="w-100 mb-2" style=" height: 250px; object-fit: cover;"
+                        alt="img not found">
+                    <h3 style="margin-bottom: 0px; padding-right:15px;">Berry Pavlova
+                        <i class="fa-solid fa-star"></i>
+                    </h3>
+                    <p style="float: right; color: rgb(121, 112, 112); ">4.85 (3,170)</p>
+                    <p style="padding-top: 10px;">A classic dessert featuring a crisp meringue shell with a soft,
+                        marshmallow-like interior, topped with whipped cream and fresh, vibrant berries.</p>
+                    <div class="d-flex justify-content-between ">
+                        <p>Large</p>
+                        <p>7.45$</p>
+                    </div>
+                    <div class="d-flex justify-content-between ">
+                        <p>Medium</p>
+                        <p>6.15$</p>
+                    </div>
+                    <div class="d-flex justify-content-between ">
+                        <p>Small</p>
+                        <p>5.75$</p>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-success">Order</button>
+                </div>
+            </div>
+        </div>
+    </div>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
         crossorigin="anonymous"></script>

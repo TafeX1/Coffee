@@ -172,3 +172,8 @@ body {
     }
 
 }
+
+.fa-solid{
+    color: rgb(255, 187, 0);
+    float: right;
+}
