@@ -96,6 +96,7 @@ body {
     background-color: #30261C;
     color: white;
     border-radius: 50px;
+    margin-top: 30px;
 }
 
 .review {
@@ -299,8 +300,14 @@ body {
     }
 
     .layer .btn {
+        margin-top: 0px;
+    }
+
+    .layer .btn {
         font-size: 10px;
     }
+
+
 
     .leftimg img {
         width: 90%;
