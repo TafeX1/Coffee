@@ -299,29 +299,22 @@ body {
         font-size: 20px;
     }
 
-    .layer .btn {
-        margin-top: 0px;
-    }
-
-    .layer .btn {
-        font-size: 10px;
-    }
-
-
-
+    
+    
+    
     .leftimg img {
         width: 90%;
     }
-
+    
     .rightimg img {
         width: 100%;
         margin-left: 0px;
     }
-
+    
     .top-section {
         font-size: 10px;
     }
-
+    
     .fa-star,
     .fa-star-half-stroke {
         font-size: 9px;
@@ -329,26 +322,30 @@ body {
         top: 30px;
         right: 40px;
     }
-
+    
     .rating-1,
     .rating-2,
     .rating-3 {
         width: 100px;
         height: 260px;
     }
-
+    
     .rating {
         gap: 20px;
     }
-
+    
     .rating h4 {
         font-size: 15px;
     }
-
-    .layer h3 {
-        font-size: 30px;
+    .layer .btn {
+        font-size: 10px;
+        margin-top: 0px;
     }
-
+    
+    .layer h3 {
+        font-size: 25px;
+    }
+    
     .subscribe {
         font-size: 15px;
     }
@@ -358,7 +355,7 @@ body {
     .card {
         width: 11rem;
     }
-
+    
     .card h5 {
         font-size: 18px;
     }
@@ -389,7 +386,7 @@ body {
 
 
     .layer h3 {
-        font-size: 25px;
+        font-size: 20px;
     }
 
      .layer .btn {
