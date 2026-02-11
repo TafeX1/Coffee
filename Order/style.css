@@ -1,6 +1,9 @@
+@import url('https://fonts.googleapis.com/css2?family=Cookie&family=The+Girl+Next+Door&display=swap');
+
+
 body {
     margin: 0;
-    background-color: rgb(219, 214, 214)
+    background-color: rgb(219, 214, 214);
 }
 
 .headbg {
@@ -36,21 +39,16 @@ body {
 .card {
     background-color: rgb(233, 225, 210);
     width: 18rem;
-    
+
 }
 
-.card-img-top{
+.card-img-top {
     height: 200px;
     object-fit: cover;
 }
+
 .card p {
     font-size: 20px;
-}
-
-.midbg {
-    font-size: 30px;
-    display: flex;
-    justify-content: center;
 }
 
 .discount {
@@ -66,6 +64,142 @@ body {
 
 .off {
     font-size: 40px;
+}
+
+.layer {
+    background-color: #d3cabb;
+    width: 100%;
+    height: 30vh;
+    display: flex;
+    justify-content: space-between;
+}
+
+.leftimg img {
+    width: 100%;
+    height: 100%;
+}
+
+.rightimg img {
+    width: 100%;
+    height: 100%;
+}
+
+.layer h3 {
+    font-size: 40px;
+    font-family: "Noto Serif", serif;
+
+}
+
+.layer .btn {
+    height: 17%;
+    width: 80%;
+    background-color: #30261C;
+    color: white;
+    border-radius: 50px;
+}
+
+.review {
+    width: 100%;
+    height: 50vh;
+    background-color: rgb(245, 229, 229);
+}
+
+.review h2 {
+    font-family: "Cookie", cursive;
+}
+
+.review h3 {
+    font-family: "The Girl Next Door", cursive;
+
+}
+
+.rating {
+    justify-content: space-around;
+    padding-top: 5vh;
+}
+
+
+.top-section {
+    display: flex;
+    padding-top: 25px;
+    justify-content: space-around;
+}
+
+.rating-1 {
+    width: 400px;
+    height: 180px;
+    border-radius: 20px;
+    background-color: rgb(196, 191, 183);
+    margin-top: 10px;
+}
+
+
+.rating-1 h4 {
+    color: rgb(248, 229, 229);
+    font-size: 20px;
+    display: flex;
+    text-align: center;
+}
+
+.rating-1 img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50px;
+    margin-right: 10px;
+}
+
+.rating-2 {
+    width: 400px;
+    height: 180px;
+    border-radius: 20px;
+    background-color: rgb(196, 191, 183);
+}
+
+
+.rating-2 h4 {
+    color: rgb(248, 229, 229);
+    font-size: 20px;
+    display: flex;
+    text-align: center;
+}
+
+.rating-2 img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50px;
+    margin-right: 10px;
+    object-fit: cover;
+}
+
+.rating-3 {
+    width: 400px;
+    height: 180px;
+    border-radius: 20px;
+    background-color: rgb(196, 191, 183);
+    margin-top: 15px;
+}
+
+
+.rating-3 h4 {
+    color: rgb(248, 229, 229);
+    font-size: 20px;
+    display: flex;
+    text-align: center;
+}
+
+.rating-3 img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50px;
+    margin-right: 10px;
+    object-fit: cover;
+}
+
+
+
+.fa-solid {
+    color: rgb(255, 187, 0);
+    float: right;
 }
 
 .subscribe {
@@ -88,6 +222,47 @@ body {
     .headbg .mt-3 {
         font-size: 20px;
     }
+
+    .leftimg img {
+        width: 70%;
+    }
+
+    .rightimg img {
+        width: 70%;
+        margin-left: 127px;
+    }
+
+    .rating {
+        gap: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .layer .btn {
+        font-size: 13px;
+    }
+
+    .leftimg img {
+        width: 90%;
+    }
+
+    .rightimg img {
+        width: 61%;
+        margin-left: 127px;
+    }
+
+    .rating {
+        gap: 20px;
+    }
+
+    .rating h4 {
+        font-size: 15px;
+    }
+
+    .layer h3 {
+        font-size: 35px;
+    }
+
 }
 
 @media (max-width: 425px) {
@@ -98,10 +273,12 @@ body {
     .card {
         width: 13rem;
     }
-    .card h5{
+
+    .card h5 {
         font-size: 20px;
     }
-    .card p{
+
+    .card p {
         font-size: 15px;
     }
 
@@ -121,24 +298,72 @@ body {
         font-size: 20px;
     }
 
+    .layer .btn {
+        font-size: 10px;
+    }
+
+    .leftimg img {
+        width: 90%;
+    }
+
+    .rightimg img {
+        width: 100%;
+        margin-left: 0px;
+    }
+
+    .top-section {
+        font-size: 10px;
+    }
+
+    .fa-star,
+    .fa-star-half-stroke {
+        font-size: 9px;
+        position: relative;
+        top: 30px;
+        right: 40px;
+    }
+
+    .rating-1,
+    .rating-2,
+    .rating-3 {
+        width: 100px;
+        height: 260px;
+    }
+
+    .rating {
+        gap: 20px;
+    }
+
+    .rating h4 {
+        font-size: 15px;
+    }
+
+    .layer h3 {
+        font-size: 30px;
+    }
+
     .subscribe {
         font-size: 15px;
     }
 }
+
 @media (max-width: 375px) {
     .card {
         width: 11rem;
     }
-    .card h5{
+
+    .card h5 {
         font-size: 18px;
     }
-    .card p{
+
+    .card p {
         font-size: 14px;
     }
 
-    a{
+    a {
         font-size: 10px;
     }
+
     .cof-junkie {
         font-size: 40px;
     }
@@ -155,25 +380,47 @@ body {
         font-size: 15px;
     }
 
+
+    .layer h3 {
+        font-size: 25px;
+    }
+
+     .layer .btn {
+        font-size: 8px;
+    }
+
     .subscribe {
         font-size: 11px;
     }
-    
+
 }
+
 @media (max-width: 320px) {
-        .card {
+    .card {
         width: 9rem;
     }
-    .card h5{
+
+    .card h5 {
         font-size: 13px;
     }
-    .card p{
+
+    .card p {
         font-size: 11px;
     }
+      .top-section {
+        font-size: 10px;
+    }
 
-}
+    .fa-star,
+    .fa-star-half-stroke {
+        font-size: 7px;
+    }
 
-.fa-solid{
-    color: rgb(255, 187, 0);
-    float: right;
+    .rating-1,
+    .rating-2,
+    .rating-3 {
+        width: 90px;
+        height: 260px;
+    }
+
 }
